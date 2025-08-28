@@ -1,1 +1,43 @@
-/home/rgukt/git.mohitha
+COMMANDS IN GITHUB
+
+Initial Setup
+git config --global username "your NAME"
+git config--global useremail"your EMAIL"
+git init
+git clone<repo_url>
+
+To work with files
+git status
+git add<file name>
+git commit
+git commit -m"message"
+
+To connet GITHUB
+git remote add origin<repo_url>
+git remote -v
+
+To push
+git push origin main
+git push -u origin main
+
+To pull
+git pull origin main 
+git fetch
+
+Forming Branch
+git branch
+git branch <NAME>
+git checkout<NAME>
+git merge<branch>
+
+
+WORK FLOW
+git init
+git add .
+git commit -m"FIRST Commit"
+git branch -M main
+git remote add origin https://github.com.username/repo.git
+git push-u origin main
+
+
+
